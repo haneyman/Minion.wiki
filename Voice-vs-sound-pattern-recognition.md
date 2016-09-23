@@ -1,0 +1,1 @@
+While the generic voice recognition sounds cool and ideally easier to consume, the fixed voice commands should be more reliable in recognition as there is no need for each word recognition, instead it will be a match rating between commands.
