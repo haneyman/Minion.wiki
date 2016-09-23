@@ -1,0 +1,1 @@
+* define minimally valuable product
