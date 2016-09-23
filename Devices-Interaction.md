@@ -1,0 +1,1 @@
+* What kind of devices will be connected and how they will interact between each other?
